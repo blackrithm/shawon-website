@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06341f">
+  <meta name="description" content="ওয়ার্ড ৫-এর উন্নয়ন প্রকল্প ও কাজের অগ্রগতি।">
+  <title>উন্নয়ন প্রকল্প | জাহিদুল ইসলাম শাওন</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=homepage-sections-20261022-3">
+  <script src="development-data.js?v=homepage-sections-20261022-3" defer></script>
+  <script src="development.js?v=homepage-sections-20261022-4" defer></script>
+</head>
+<body id="top" class="development-page">
+  <header class="development-topbar">
+    <a class="development-brand" href="index.html#home"><span class="development-brand-mark"><img src="shawon2.jpg" alt="" decoding="async"></span><span>জাহিদুল ইসলাম শাওন<small>মেম্বার প্রার্থী · ওয়ার্ড ৫</small></span></a>
+    <a class="development-back" href="index.html#development"><span aria-hidden="true">←</span> মূল পাতায় ফিরুন</a>
+  </header>
+  <main>
+    <section class="development-page-hero">
+      <div class="development-page-hero-inner">
+        <p>পাথালিয়া ইউনিয়ন · ৫ নম্বর ওয়ার্ড</p>
+        <h1>উন্নয়ন <em>প্রকল্প</em></h1>
+        <span>এলাকার জন্য নেওয়া কাজ ও প্রকল্পের অগ্রগতি</span>
+      </div>
+    </section>
+    <section class="development-page-content" aria-label="উন্নয়ন প্রকল্পের তালিকা">
+      <div class="project-toolbar">
+        <div class="project-toolbar-heading">
+          <div><span>প্রকল্প তালিকা</span><h2>কাজের অগ্রগতি</h2></div>
+          <button class="project-reset" id="project-reset" type="button" title="সব ফিল্টার মুছুন" aria-label="সব ফিল্টার মুছুন">↺</button>
+        </div>
+        <div class="project-filters" role="group" aria-label="অবস্থা দিয়ে প্রকল্প ফিল্টার">
+          <button type="button" data-project-filter="all" aria-pressed="true">সব <span id="count-all">০৭</span></button>
+          <button type="button" data-project-filter="complete" aria-pressed="false">সম্পূর্ণ <span id="count-complete">০৩</span></button>
+          <button type="button" data-project-filter="ongoing" aria-pressed="false">চলমান <span id="count-ongoing">০১</span></button>
+          <button type="button" data-project-filter="approved" aria-pressed="false">অনুমোদিত <span id="count-approved">০০</span></button>
+          <button type="button" data-project-filter="upcoming" aria-pressed="false">আগামী প্রকল্প <span id="count-upcoming">০৩</span></button>
+        </div>
+        <div class="project-date-filters">
+          <label><span>শুরু</span><input id="project-date-from" type="date" aria-label="শুরুর তারিখ"></label>
+          <label><span>শেষ</span><input id="project-date-to" type="date" aria-label="শেষের তারিখ"></label>
+          <label class="project-missing-toggle"><input id="project-date-missing" type="checkbox"><span>তারিখ মিসিং</span></label>
+        </div>
+        <p class="project-date-note" id="project-date-note">প্রকল্পের তারিখ এখনো যোগ করা হয়নি।</p>
+      </div>
+      <div class="project-results-summary"><span id="project-result-count" aria-live="polite">০৭টি প্রকল্প</span><span id="project-active-filter">সব প্রকল্প</span></div>
+      <div class="project-results" id="development-results" aria-live="polite"></div>
+      <p class="project-empty" id="project-empty" hidden>এই ফিল্টারে কোনো প্রকল্প পাওয়া যায়নি। তারিখ মিসিং প্রকল্প দেখতে সেই ফিল্টারটি নির্বাচন করুন।</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-identity"><a class="footer-brand" href="index.html#home">জাহিদুল ইসলাম শাওন</a><span>মেম্বার প্রার্থী · ওয়ার্ড ৫ · পাথালিয়া ইউনিয়ন</span></div>
+    <a class="footer-top" href="#top">উপরে ফিরুন ↑</a>
+  </footer>
+</body>
+</html>
